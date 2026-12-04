@@ -1,4 +1,4 @@
-# Kris
+﻿# Kris
 
 **Information Technology | Systems Support | Technical Operations**
 
@@ -84,4 +84,28 @@ and SQL projects covering:
 - PostgreSQL roles and access permissions
 
 [Explore SQL & Database Administration Labs](https://github.com/byzantinedigital-svg/it-helpdesk-labs/tree/main/database-labs)
+
+
+## Linux Systems Administration & Troubleshooting
+
+My Linux portfolio covers command-line operations, system
+administration, troubleshooting, security, and automation.
+
+| Technical Area | Skills and Tools |
+|---|---|
+| File System Administration | ls, find, mkdir, cp, mv, symbolic links |
+| User and Group Management | useradd, usermod, groups, access control |
+| File Permissions | chmod, chown, least privilege |
+| Process Management | ps, top, kill, resource monitoring |
+| Service Administration | systemctl, journalctl |
+| Log Analysis | grep, awk, sed, authentication logs |
+| Network Troubleshooting | ip, ss, ping, DNS diagnostics |
+| Bash Automation | Variables, loops, functions, conditional logic |
+| Storage Management | df, du, lsblk |
+| Backup and Recovery | tar, gzip, integrity verification |
+| Remote Administration | SSH, key-based authentication |
+| Security | Permissions, authentication, system hardening |
+
+[Explore Linux Administration Labs](https://github.com/byzantinedigital-svg/it-helpdesk-labs/tree/main/linux-labs)
+
 
