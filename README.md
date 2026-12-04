@@ -2,11 +2,15 @@
 
 **Information Technology | Systems Support | Technical Operations**
 
+---
+
 ## Professional Background
 
-My professional background includes law enforcement, operations management, personnel leadership and customer-facing technical support. These experiences have shaped how I approach problem-solving, communicate with others and manage responsibilities in demanding environments.
+My background spans law enforcement, business operations, personnel management and customer-facing technical support.
 
-I am transitioning into information technology with a focus on systems administration, infrastructure support, networking and security. I bring an established work ethic, investigative experience and an understanding of how technology supports day-to-day business operations.
+Having spent years managing people, resolving operational problems and conducting investigations, I understand the importance of sound judgment, clear communication and accountability.
+
+I am bringing that experience into information technology, with a focus on enterprise systems, infrastructure support, automation and information security.
 
 ## Technical Focus
 
@@ -15,37 +19,54 @@ I am transitioning into information technology with a focus on systems administr
 | Systems Administration | Windows, Linux, Active Directory, Group Policy |
 | Network Infrastructure | TCP/IP, DNS, DHCP, VLANs, Wireshark |
 | Automation | PowerShell, Bash, Git |
-| Enterprise Support | Microsoft 365, Entra ID, workstation provisioning |
-| Information Security | Splunk, log analysis, endpoint security, incident investigation |
-| Service Delivery | Technical documentation, incident management, escalation procedures |
+| Enterprise Support | Microsoft 365, Entra ID, Workstation Provisioning |
+| Information Security | Splunk, Event Analysis, Incident Investigation |
+| Service Delivery | Documentation, Incident Management, Escalation |
 
-## Technical Portfolio
+## Selected Technical Projects
 
-[IT Support & Infrastructure Portfolio](https://github.com/byzantinedigital-svg/it-helpdesk-labs)
+| Project | Technical Focus |
+|---|---|
+| [Windows Network Troubleshooting](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/001-dhcp-network-troubleshooting.md) | DHCP, connectivity and root cause analysis |
+| [Active Directory Domain Deployment](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/017-ad-domain.md) | Enterprise identity and infrastructure |
+| [Employee Onboarding Automation](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/019-onboarding.md) | PowerShell and account provisioning |
+| [Network Traffic Analysis](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/021-wireshark.md) | Packet inspection and network diagnostics |
+| [Security Incident Investigation](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/025-splunk.md) | SIEM, log correlation and investigation |
+| [Infrastructure Capstone](https://github.com/byzantinedigital-svg/it-helpdesk-labs/blob/main/labs/030-capstone.md) | Integrated systems troubleshooting |
 
-A collection of technical lab scenarios, troubleshooting documentation and automation utilities covering enterprise IT support, infrastructure administration and information security.
+[View the complete technical portfolio](https://github.com/byzantinedigital-svg/it-helpdesk-labs)
 
-Areas of focus include:
-
-- Enterprise systems and identity administration
-- Network diagnostics and infrastructure troubleshooting
-- PowerShell automation and operational efficiency
-- Security monitoring and incident investigation
-- Business continuity and disaster recovery
-- Technical support and service delivery
+The repository contains technical lab scenarios, diagnostic procedures and automation utilities developed for practical technical development.
 
 ## Professional Approach
 
-I believe effective technical support begins with understanding the problem, listening to the people affected and communicating clearly throughout the resolution process.
+Technology ultimately serves people and business operations. Understanding the needs of an end user is just as important as understanding the system they are using.
 
-My management and investigative experience has reinforced the importance of sound judgment, accurate documentation, confidentiality and accountability. I am comfortable working independently, collaborating across departments and seeking guidance when appropriate.
+My approach emphasizes:
 
-I value constructive feedback, professional development and productive working relationships. My objective is to contribute to an organization not only through technical ability, but also through reliability, professionalism and effective communication.
+- Taking ownership of problems and following through on commitments.
+- Communicating technical information clearly to nontechnical personnel.
+- Maintaining productive relationships across departments.
+- Prioritizing issues according to business impact.
+- Exercising discretion when handling sensitive information.
+- Producing accurate documentation that others can rely on.
+- Welcoming constructive feedback and learning from colleagues.
+
+I am comfortable working independently, but recognize the importance of collaboration, appropriate escalation and knowing when to seek additional expertise.
 
 ## Professional Development
 
-**Google IT Support Professional Certificate — Coursera**
+**Google IT Support Professional Certificate**  
+Coursera | In Progress
 
-Currently pursuing certification and developing practical knowledge through structured technical training, lab environments and independent projects.
+Areas of continued technical development:
 
-Continued areas of development include enterprise infrastructure, systems administration, automation and information security.
+- Enterprise systems and infrastructure administration
+- Network troubleshooting and diagnostics
+- PowerShell automation
+- Identity and access management
+- Security monitoring and incident response
+
+---
+
+Technical Documentation | Operational Reliability | Professional Accountability
