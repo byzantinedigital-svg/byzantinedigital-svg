@@ -70,3 +70,18 @@ Areas of continued technical development:
 ---
 
 Technical Documentation | Operational Reliability | Professional Accountability
+## SQL & Database Administration
+
+My technical portfolio also includes database administration
+and SQL projects covering:
+
+- SQL queries, joins and aggregate functions
+- Relational database design and data integrity
+- Database transactions and rollback
+- Indexing and query performance optimization
+- Database security and audit investigations
+- Database backup and recovery
+- PostgreSQL roles and access permissions
+
+[Explore SQL & Database Administration Labs](https://github.com/byzantinedigital-svg/it-helpdesk-labs/tree/main/database-labs)
+
